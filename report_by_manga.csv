@@ -74,7 +74,6 @@ owari-no-seraph,258,0,0,258,0,0,0,258,0.0%
 tokyo-shinobi-squad,250,0,0,250,0,0,0,250,0.0%
 3-gatsu-no-lion,306,0,65,241,0,0,0,306,0.0%
 eizen-karukaya-kaiitan,337,0,96,241,0,0,0,337,0.0%
-jojo-no-kimyou-na-bouken-part-4-daiyamondo-wa-kudakenai,377,79,61,237,0,0,0,298,21.0%
 itsuwari-no-freja,237,0,1,236,0,0,0,237,0.0%
 mr-villains-day-off,355,0,125,230,0,0,0,355,0.0%
 teito-seihai-kitan-fate-type-redline,232,0,3,229,0,0,0,232,0.0%
@@ -84,11 +83,13 @@ choujin-x,292,0,88,204,0,0,0,292,0.0%
 terra-formars-v2,348,0,144,204,0,0,0,348,0.0%
 naruto-gaiden-nanadaime-hokage-to-akairo-no-hanatsuzuki,199,0,0,199,0,0,0,199,0.0%
 terra-formars-gaiden-keiji-onizuka,199,0,0,199,0,0,0,199,0.0%
+jojo-no-kimyou-na-bouken-part-4-daiyamondo-wa-kudakenai,376,83,61,197,35,0,0,258,22.1%
 unmei-no-hito-ni-deau-hanashi,350,0,154,196,0,0,0,350,0.0%
 beelzebub-bangai-hen,189,0,0,189,0,0,0,189,0.0%
 ginga-tetsudou-no-yoru,189,0,0,189,0,0,0,189,0.0%
 ayakashi-triangle,187,0,0,187,0,0,0,187,0.0%
 king-of-the-octagon,309,0,134,175,0,0,0,309,0.0%
+unknown,2235,1889,64,159,123,0,0,223,84.5%
 zombie-powder,157,0,2,155,0,0,0,157,0.0%
 one-piece,9434,9223,45,151,15,0,0,196,97.8%
 sousou-no-frieren,170,0,20,150,0,0,0,170,0.0%
@@ -96,7 +97,6 @@ kimetsu-no-yaiba,1433,38,1258,137,0,0,0,1395,2.7%
 boku-no-hero-academia-2,304,48,131,125,0,0,0,256,15.8%
 duranki,154,0,30,124,0,0,0,154,0.0%
 fuguruma-kan-raihoki,122,0,0,122,0,0,0,122,0.0%
-unknown,2195,1889,64,119,123,0,0,183,86.1%
 sayonara-mini-skirt,439,0,325,114,0,0,0,439,0.0%
 solo-leveling,3258,3146,0,82,0,0,30,112,96.6%
 noru,106,0,0,106,0,0,0,106,0.0%
@@ -179,7 +179,7 @@ gachiakuta,3368,3366,0,2,0,0,0,2,99.9%
 kaze-no-tani-no-nausicaa,1082,1080,0,2,0,0,0,2,99.8%
 shinobi-goto,1437,1435,0,2,0,0,0,2,99.9%
 yomotsuhegui-fruit-of-the-underworld,96,0,94,2,0,0,0,96,0.0%
-nippon-sangoku-2,1459,905,0,2,552,0,0,2,62.0%
+nippon-sangoku-2,1543,905,0,2,636,0,0,2,58.7%
 naruto-digital-colored,13355,13334,20,1,0,0,0,21,99.8%
 gintama,63,62,0,1,0,0,0,1,98.4%
 gokurakugai,422,0,421,1,0,0,0,422,0.0%
